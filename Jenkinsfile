@@ -174,7 +174,7 @@ spec:
                         echo 'Checking out GitOps repository...'
 
                         git branch: 'main',
-                            credentialsId: 'github-gitops',
+                            credentialsId: 'github1-token',
                             url: 'https://github.com/hatif007/devops-final-exam-gitops.git'
 
                         sh 'git config --global --add safe.directory "$PWD"'
@@ -221,7 +221,7 @@ spec:
 
                                 withCredentials([
                                     gitUsernamePassword(
-                                        credentialsId: 'github-gitops'
+                                        credentialsId: 'github1-token'
                                     )
                                 ]) {
                                     sh 'git push origin main'
