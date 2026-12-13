@@ -143,7 +143,7 @@ spec:
                 container('docker') {
                     withCredentials([
                         usernamePassword(
-                            credentialsId: 'Docker_hub',
+                            credentialsId: 'github1-token',
                             usernameVariable: 'DOCKER_USERNAME',
                             passwordVariable: 'DOCKER_PASSWORD'
                         )
